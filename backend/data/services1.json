@@ -1,0 +1,1940 @@
+[
+  {
+    "entity": "وزارة الداخلية",
+    "service": "قدم خدمة أو مجموعة خدمات محددة عبر القنوات الرقمية.",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "- Digital Service",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "تجديد الجواز",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "خدمة للجهات الحكوميةخدمة للأعمال",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة تجديد رخص السكن الجماعي",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "إصدار رخصة مؤقتة لمنفذ بيع متجر متنقل",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "إصدار رخصة حرفية جديدة",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "طلب تنسيق حفريات متعددة",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "طلب إصدار تصريح حفرية جديدة",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "إصدار رخصة سكن جماعي للأفراد",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة طلب نظام أمني",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة طلب الصيانة",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة الكيبل التلفزيوني",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة استخدام المردم الصحي",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة تجديد رخص السكن الجماعي",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "إصدار رخصة مؤقتة لمنفذ بيع متجر متنقل",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "إصدار رخصة حرفية جديدة",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "طلب تنسيق حفريات متعددة",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "طلب إصدار تصريح حفرية جديدة",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "إصدار رخصة سكن جماعي للأفراد",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة طلب نظام أمني",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة طلب الصيانة",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة الكيبل التلفزيوني",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة استخدام المردم الصحي",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "تجديد حجز موقع لرخصة عربة متنقلة",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "تجديد رخصة مؤقتة لمنفذ بيع متجر متنقل",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "إصدار رخصة عربة متنقلة",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة إلغاء رخص السكن الجماعي",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "أنقر على الخدمة للحصول على الرابط",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "الجهةالمنصةالخدمة",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "طلب تسجيل واقعة إيجارية",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "إعادة إبرام العقود والتجديد التلقائي",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "تسجيل وتوثيق العقد التجاري",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "تسجيل وتوثيق العقد السكني",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة إصدار الفواتير",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة نقل عداد المياه الرئيسي باسم الجمعية",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة اصدار الرقم الموحد   700",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة الترشح  للرئاسة",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة إنشاء جمعية جديدة",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة الانضمام للجمعية",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "تجديد حجز موقع لرخصة عربة متنقلة",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "تجديد رخصة مؤقتة لمنفذ بيع متجر متنقل",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "إصدار رخصة عربة متنقلة",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة إلغاء رخص السكن الجماعي",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "أنقر على الخدمة للحصول على الرابط",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "الجهةالمنصةالخدمة",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "طلب تسجيل واقعة إيجارية",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "إعادة إبرام العقود والتجديد التلقائي",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "تسجيل وتوثيق العقد التجاري",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "تسجيل وتوثيق العقد السكني",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة إصدار الفواتير",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة نقل عداد المياه الرئيسي باسم الجمعية",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة اصدار الرقم الموحد   700",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة الترشح  للرئاسة",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة إنشاء جمعية جديدة",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة الانضمام للجمعية",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "أمانة منطقة الرياض",
+    "service": "طلب مطبات",
+    "platform": "بوابة الخدمات",
+    "url": "https://www.alriyadh.gov.sa/ar/e-services"
+  },
+  {
+    "entity": "أمانة منطقة الرياض",
+    "service": "أنقر على الخدمة للحصول على الرابط",
+    "platform": "بوابة الخدمات",
+    "url": "https://www.alriyadh.gov.sa/ar/e-services"
+  },
+  {
+    "entity": "أمانة منطقة الرياض",
+    "service": "الجهةالمنصةالخدمة",
+    "platform": "بوابة الخدمات",
+    "url": "https://www.alriyadh.gov.sa/ar/e-services"
+  },
+  {
+    "entity": "أمانة منطقة الرياض",
+    "service": "940 الشكاوى والبلاغات والمقترحات",
+    "platform": "بوابة الخدمات",
+    "url": "https://www.alriyadh.gov.sa/ar/e-services"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "إصدار تقرير مساحي",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "إصدار شهادة إشغال",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة التأجير المؤقت",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "إصدار تقرير مساحي",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "إصدار شهادة إشغال",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة التأجير المؤقت",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "أمانة منطقة الرياض",
+    "service": "طلب صاحب البيانات الشخصية",
+    "platform": "بوابة الخدمات",
+    "url": "https://www.alriyadh.gov.sa/ar/e-services"
+  },
+  {
+    "entity": "أمانة منطقة الرياض",
+    "service": "إصدار شهادة الدفن",
+    "platform": "بوابة الخدمات",
+    "url": "https://www.alriyadh.gov.sa/ar/e-services"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة طباعة رمز الاستجابة السريع",
+    "platform": "بلدي",
+    "url": "https://www.balady.gov.sa"
+  },
+  {
+    "entity": "وزارة البلديات والإسكان",
+    "service": "خدمة طباعة رمز الاستجابة السريع",
+    "platform": "سكني",
+    "url": "https://sakani.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "أنقر على الخدمة للحصول على الرابط",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "الجهةالمنصةالخدمة",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار مشهد الإعاقة",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "خدمة صرف مستحقات العجز المهني",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "ابلاغ العودة للعمل",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "أنقر على الخدمة للحصول على الرابط",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "الجهةالمنصةالخدمة",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "إصدار شهادة الأجور",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب عدول عن ضم خدمة وفق نظام تبادل المنافع",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "ضم خدمة إلى التأمينات الاجتماعية - تبادل المنافع",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "العدول عن طلب ضم",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "ضم خدمة مشترك من التأمينات إلى التقاعد",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "إصدار شهادات المشتركين",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "بيانات الخدمة",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب عدول عن ضم حكومي",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب التزام بنكي",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "إصدار شهادة الاشتراك",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب التقاعد",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "الإبلاغ عن انتكاسة",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب استبعاد من منشأة",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "إصدار بطاقة مستفيد",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "الحصول على الخدمة في منتج دعم النقل  (وصول)",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "تقديم طلب دعم في دعم معاهد الشراكات الاستراتيجية",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب الدعم المباشر للشهادات المهنية الاحترافية",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "تقديم طلب الدعم من منتج دعم توظيف",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "التسجيل في منتج العمل الحر (مسار توصيل الطلبات)",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "التقديم على طلب استضافة أكشاك تجار",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "إصدار شهادة مقدار المنافع",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب الاستثناء من المهلة النظامية للتقديم على منفعة ساند",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "إدارة الطلبات عند إضافة خدمة جديدة للمركز",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "حجز الخدمة لدى مراكز الضيافة أو المدارس الأهلية",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب اعتماد مراكز الرعاية وإضافة الخدمات",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب اعتماد الأم  وإضافة  الأطفال في دعم ضيافة الأطفال",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "رصد بلاغات مخالفات نظام العمل",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب التسجيل بدور الرعاية لكبار السن",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار و تجديد رخص العمل",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "تجديد وثيقة العمل الحر",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار بطاقة تخفيض أجور الإركـاب للشخص ذوي الإعاقة ومرافقه",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار مشهد ضماني",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "متابعة الطلبات",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب شهادة وظيفية",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب نقل العمالة الوافدة",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "العمل المرن (توثيق العقود)",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار ترخيص مراكز ضيافة الأطفال",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار بيان خدمة للتقاعد",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب اعتماد المؤهل في منصة (جدارات)",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "خدمة هلا (التحليل المالي)",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار شهادة تعريف بالاحتضان",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب مكافئة نهاية الاحتضان",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار ترخيص مركز إرشاد أسري أهلي",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إدارة طلبات تسجيل الاطفال",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار تصريح السفر وجواز السفر وتجديده للأيتام",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب إصدار تأشيرة عمالة منزلية إلكترونيا",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب إعتماد لائحة تنظيم عمل",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار رخصة مهنية للعاملين في منافذ البيع لنشاط الذهب",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إنشاء و توثيق عقد عمل عن بعد",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار بطاقة اضطراب التوحد",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب استشارة أسرية",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "الإبلاغ عن مخالفة",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلبات البيانات وتقارير",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "تقديم طلب الدعم على منتج دعم العمل الحر ( النقل الموجه  )",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب إصدار تأشيرة لذوي الإعاقة",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "خدمة قرار مكافاة الطلبة الجامعيين ذوي الاعاقة",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب الخدمات الاستشارية",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب الاستفادة من منافذ البيع المعتمدة",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب تدريب أو استشارة لأسر منتجة",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب تسجيل منتجات الأسر المنتجة",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب اشتراك بمنتج زود الادخاري للأسر المنتجة",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب تمويل أسرة منتجة",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب اصدار شهادة تسجيل أسرة منتجة",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب تسجيل واعتماد الاسر المنتجة",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "خدمة تعديل بيانات العميل",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "خدمة قرار مكافاة الطلبة الجامعيين ذوي الإعاقة",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "خدمة إدراج فرصة تطوعية",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "خدمة تسجيل المتطوعين",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "خدمة إصدار شهادة منشأة",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "إصدار شهادة الزكاة والدخل",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "خدمة تسجيل منشأة حكومية، خليجية، منظمة دولية/إقليمية",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "الإبلاغ عن إصابة عمل",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "إصدار قائمة بالمشتركين المسجلين لدى المنشأة",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "إصدار شهادة السلامة والصحة المهنية",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب تعويض تكاليف العلاج",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "الإبلاغ عن إصابة جماعية",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب مراجعة مخالفة صادرة من المؤسسة",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "إصدار شهادة التدريب من مزودي خدمات التدريب في مهارات",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب تسجيل في برنامج تدريبي لشهادة احترافية",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب دعم برنامج تدريبي لشهادة احترافية",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب مراجعة قرار متخذ من المؤسسة",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب تمويل الدورة التشغيلية",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "إدارة طلبات الالتحاق من قبل مزودي التدريب لمنتج مهارات",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار تصاريح أجير",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "خدمة طلب إلغاء ترخيص لمركز (من المالك)",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب تعليق العمل في مركز أهلي",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار موافقة مبدئية لمركز إرشاد أسري أهلي",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار شهادة المواءمة",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "التوثيق الإلكتروني لعقود العمالة المنزلية",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار تأشيرات العمل الفورية",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إصدار الشهادات",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "طلب تجديد رخصة نهائية",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "تجديد ترخيص شركة أو مكتب استقدام",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "طلب مقابلة شخصية في منصة (جدارات)",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "خدمة نقل ملكية مركز أهلي",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إلغاء طلب الانضمام إلى برنامج تحمل الدولة للرسوم",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "خدمة تسجيل منشأة",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "إصدار شهادة التزام",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "خدمة رفع الملف الشهري (بيانات إفرادية)",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "خدمة إدارة حسابات المفوضين",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "(توثيق)",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "متابعة وتوثيق الإجراءات و الوقوعات الوظيفية آليا",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "إدارة طلبات تفعيل المراكز",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "وزارة الموارد البشرية والتنمية الاجتماعية",
+    "service": "خدمة التسوية الودية للخلافات العمالية",
+    "platform": "قوى",
+    "url": "https://www.qiwa.sa"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "خدمة الاطلاع على بيانات المشتركين المزودة للمؤسسة",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "تقديم الخدمة للمريض عن بعد دون الحاجة لتواجد المريض بالمستشفى. حيث يقدم التطبيق المعلومات الخاصة",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "المؤسسة العامة للتأمينات الاجتماعية",
+    "service": "يقدم التطبيق خدمات الإطلاع على السجل الدوائي للمريض و طلب إعادة صرف الدواء. وخدمة الإطلاع على عدد من",
+    "platform": "تأميناتي",
+    "url": "https://www.gosi.gov.sa/GOSIOnline"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "أنقر على الخدمة للحصول على الرابط",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "الجهةالمنصةالخدمة",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "طلب محو سابقة - رد اعتبار",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "طلب السماح له بالسفر ورفع اسمه من القائمة (للسعودي)",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "خدمة زواج سعودي من غير سعودية بالخارج",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "طلب عدم الإبعاد من المملكة العربية السعودية (لغير السعودي)",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "طلب نقل سجين من سجن لآخر",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "طلب الخروج المؤقت للسجين",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "طلب موعد مع الامارة",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "إصدار تصاريح الحج خلال موسم الحج",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "تقديم شكوى أو بلاغ",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "طلب تصريح دخول",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة الداخلية",
+    "service": "خدمة تقديم الشكاوى والاستفسارات والمقترحات (الشكاوى)",
+    "platform": "أبشر",
+    "url": "https://www.absher.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "خدمة التعليم الالكتروني",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "طلب الحاق في بعثة",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "طلب منحة داخلية لغير السعوديين",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "طلب تقديم على بعثة في برنامج خادم الحرمين الشريفين للابتعاث",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "خدمة النقل المدرسي",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "تقديم بلاغ فني",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "طلب إعادة إصدار الشهادات الدراسية «نتائجي»",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "خدمة مقرراتي (المقررات الدراسية)",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "خدمة الصرف والاحتياج",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "خدمة التبادل المعرفي",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "خدمة الكراسي البحثية",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "خدمة الجامعات الريادية",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "خدمة جوائز التميز",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "طلب استفسار",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "طلب لقاء",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "طلب دراسة في الخارج على الحساب الخاص",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "أنقر على الخدمة للحصول على الرابط",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "الجهةالمنصةالخدمة",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "خدمة نقل أو ندب المعلمين والمعلمات ذوي الظروف الخاصة",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التعليم",
+    "service": "طلب الاستعانة بعضو هيئة تدريس جامعه سعودية (مستشار)",
+    "platform": "مدرستي",
+    "url": "https://schools.madrasati.sa"
+  },
+  {
+    "entity": "وزارة التجارة",
+    "service": "أنقر على الخدمة للحصول على الرابط",
+    "platform": "المركز السعودي للأعمال",
+    "url": "https://www.business.gov.sa"
+  },
+  {
+    "entity": "وزارة التجارة",
+    "service": "الجهةالمنصةالخدمة",
+    "platform": "المركز السعودي للأعمال",
+    "url": "https://www.business.gov.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب تحديث بيانات مأذون أنكحة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "التحقق من طلب التنفيذ",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "إصدار وكالة فردية",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقديم طلب إفلاس",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "توثيق طلاق",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "أنقر على الخدمة للحصول على الرابط",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "الجهةالمنصةالخدمة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "توثيق ورثة متوفى",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "استعلام عن طلب تنفيذ",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب إمهال - تأجيل السند التنفيذي",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقديم طلب تنفيذ",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب ترخيص مأذون أنكحة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب تجديد ترخيص مأذون أنكحة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقديم طلب صلح جديد إلكتروني",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "استعلام عن حالة طلب الصلح",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب إعادة قيد محام",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "توثيق رهن أعيان",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "إنشاء طلب فك رهن عقاري",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقديم طلب تحديث أو تعديل صك عقاري",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "انشاء طلب رهن عقاري جديد",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب تجديد ترخيص محاماة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب ترخيص محاماة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب ترخيص مكتب محاماة أجنبي",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب ترخيص مكتب محاماة أجنبي مؤقت",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب ترخيص الممثل النظامي (الترافع عن الشخصية المعنوية",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب تسجيل محامي متدرب جديد",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "خدمة طلب الاطلاع على الإعلان عن المزادات",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب ترخيص موثق",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "توثيق الإستحقاق لتمويل الزواج",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "توثيق حضانة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "توثيق خلع",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "إنشاء طلب نقل رهن عقار",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب انتقال محام",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "فرز الطلبات",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب تحديث بيانات",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "اعتماد طلبات تحديث البيانات",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب مقابلة معالي الرئيس",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب طباعة خطاب تعريف الكتروني",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "خدمة عقد اجتماعات هيئة التفتيش القضائي واعتماد خططها.",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "خدمة تقديم الايضاحات من القاضي على ملاحظات المفتش.",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب زيارة عن بعد",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب اعتراض أمام المحكمة الإدارية العليا",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقديم الطلبات القضائية",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "مراجعة طلب التنفيذ وإحالته",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقرير مبدئي  لطلب التنفيذ",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "متابعة الطلبات",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقديم طلب التحاق بالسلك القضائي",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقديم طلب حجز موعد",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقديم طلب لقاء معالي الرئيس",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب مطبوعة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب استئناف",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقديم طلب تمديد",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "توثيق الدفع المباشر",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تفعيل طلب النفقة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "إيقاف طلب النفقة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقديم طلب تحديث دوري",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقديم طلب تحديث",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقديم طلب نفقة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "انشاء طلب تعديل قيمة الرهن العقاري",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "إضافة وارث في طلبات تنفيذ مورثه",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب وقف السير في الدعوى",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب رقمنة وثيقة حصر الورثة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب ترك الخصومة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب ترخيص مقدم خدمة تنفيذ",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب استمرار السير في الدعوى",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب إعادة النظر في قضية مشطوبة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب التدخل",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب تصحيح الحكم أو تفسيره",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب إيداع مذكرة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب مذكرة الدفاع الأولى",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب إصدار فاتورة إعلان",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب إصدار فاتورة سداد",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب إعادة تفعيل طلب تنفيذ بعد انتهاء مدة الإمهال",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "خدمة طلب إنهاء طلب التنفيذ",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب تحويل مبلغ محجوز",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلبات الإعسار",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "الاطلاع على طلبات التنفيذ للمنشأة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب ادراج ممثل نظامي",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "استكمال طلب قيد المستشار القانوني غير السعودي",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب النقض",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب الإدخال",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب تسجيل وكالة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلباتي",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقديم طلبات/منازعة تنفيذ",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "طلب اذن بداية ونهاية الدوام",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقديم طلب إجازة",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "الطلبات القضائية",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "خدمة التعيين",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "وزارة العدل",
+    "service": "تقديم طلب التنفيذ من جهة إدارية",
+    "platform": "ناجز",
+    "url": "https://www.najiz.sa"
+  },
+  {
+    "entity": "هيئة الحكومة الرقمية",
+    "service": "تحول رقمي - بلاغ رقمي",
+    "platform": "المنصة الوطنية الموحدة",
+    "url": "https://www.gov.sa"
+  },
+  {
+    "entity": "هيئة الحكومة الرقمية",
+    "service": "خدمة الواجهات البرمجية",
+    "platform": "المنصة الوطنية الموحدة",
+    "url": "https://www.gov.sa"
+  },
+  {
+    "entity": "هيئة الحكومة الرقمية",
+    "service": "طلب مجموعة بيانات مفتوحة جديدة",
+    "platform": "المنصة الوطنية الموحدة",
+    "url": "https://www.gov.sa"
+  },
+  {
+    "entity": "هيئة الحكومة الرقمية",
+    "service": "خدمة الدعم الفني",
+    "platform": "المنصة الوطنية الموحدة",
+    "url": "https://www.gov.sa"
+  },
+  {
+    "entity": "هيئة الحكومة الرقمية",
+    "service": "تقديم طلب ترشيح",
+    "platform": "المنصة الوطنية الموحدة",
+    "url": "https://www.gov.sa"
+  },
+  {
+    "entity": "هيئة الحكومة الرقمية",
+    "service": "إصدار شهادة اعتماد البنية المؤسسية الوطنية",
+    "platform": "المنصة الوطنية الموحدة",
+    "url": "https://www.gov.sa"
+  },
+  {
+    "entity": "هيئة الحكومة الرقمية",
+    "service": "طلب رخصة البرمجيات الحرة والمفتوحة المصدر",
+    "platform": "المنصة الوطنية الموحدة",
+    "url": "https://www.gov.sa"
+  },
+  {
+    "entity": "هيئة الحكومة الرقمية",
+    "service": "تجديد شهادة تسجيل المنصة",
+    "platform": "المنصة الوطنية الموحدة",
+    "url": "https://www.gov.sa"
+  },
+  {
+    "entity": "هيئة الحكومة الرقمية",
+    "service": "أنقر على الخدمة للحصول على الرابط",
+    "platform": "المنصة الوطنية الموحدة",
+    "url": "https://www.gov.sa"
+  },
+  {
+    "entity": "هيئة الحكومة الرقمية",
+    "service": "الجهةالمنصةالخدمة",
+    "platform": "المنصة الوطنية الموحدة",
+    "url": "https://www.gov.sa"
+  },
+  {
+    "entity": "هيئة الحكومة الرقمية",
+    "service": "إدارة الطلبات",
+    "platform": "المنصة الوطنية الموحدة",
+    "url": "https://www.gov.sa"
+  },
+  {
+    "entity": "هيئة الحكومة الرقمية",
+    "service": "معرفة مستوى توثيق أسماء النطاقات",
+    "platform": "المنصة الوطنية الموحدة",
+    "url": "https://www.gov.sa"
+  },
+  {
+    "entity": "هيئة الحكومة الرقمية",
+    "service": "خدمات التحقق من تطبيق بروتوكولات توثيق البريد الإلكتروني",
+    "platform": "المنصة الوطنية الموحدة",
+    "url": "https://www.gov.sa"
+  },
+  {
+    "entity": "هيئة الحكومة الرقمية",
+    "service": "خدمات إنشاء السجلات المطلوبة لبروتوكولات توثيق البريد",
+    "platform": "المنصة الوطنية الموحدة",
+    "url": "https://www.gov.sa"
+  },
+  {
+    "entity": "هيئة الحكومة الرقمية",
+    "service": "تطبيق زيارتي هو أحد التطبيقات المقدمة من الشؤون الصحية بالحرس الوطني لخدمة مراجعيها ويهدف التطبيق",
+    "platform": "المنصة الوطنية الموحدة",
+    "url": "https://www.gov.sa"
+  }
+]
