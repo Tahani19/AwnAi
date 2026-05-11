@@ -1,5 +1,6 @@
 
 <img width="1917" height="1017" alt="AwnUI" src="https://github.com/user-attachments/assets/fba686fe-71f0-420f-ba9d-96377d3b6603" />
+
 **Saudi Government AI Assistant (Awn)**
 Built a full-stack AI-powered government assistant that helps users find official Saudi government services and platforms 
 using a hybrid AI architecture combining a structured JSON knowledge base with local LLM inference via Ollama.
