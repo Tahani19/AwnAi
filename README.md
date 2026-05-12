@@ -49,3 +49,25 @@ using a hybrid AI architecture combining a structured JSON knowledge base with l
 -CRUD operations
 -API integration
 -Full Stack Development
+_________________________________________________________________________________________________________________
+
+# Requirements
+Before running the project, install:
+
+- Node.js
+- MongoDB
+- Ollama
+
+# 1) Install Node.js
+Download Node.js:
+https://nodejs.org
+
+# 2) Install MongoDB
+Download MongoDB Community Server:
+https://www.mongodb.com/try/download/community
+
+
+# 3) Install Ollama
+Download Ollama:
+https://ollama.com/download
+ollama pull llama3.2:3b
